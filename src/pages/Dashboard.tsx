@@ -14,7 +14,8 @@ import {
   Bell,
   Users,
   Film,
-  FileEdit
+  FileEdit,
+  Type
 } from "lucide-react";
 import {
   Card,
@@ -40,6 +41,7 @@ const dashboardItems = [
   { icon: Film, title: "Video Editor", link: "/video-editor", color: "text-pink-500" },
   { icon: Users, title: "Video Meet", link: "/video-meet", color: "text-cyan-500" },
   { icon: FileEdit, title: "PDF Editor", link: "/pdf-editor", color: "text-indigo-500" },
+  { icon: Type, title: "Text Editor", link: "/text-editor", color: "text-primary" },
   { icon: Apple, title: "Food Tracker", link: "/food-tracker", color: "text-green-500" },
   { icon: FileText, title: "Articles", link: "/articles", color: "text-teal-500" },
   { icon: MessageSquare, title: "Feedback", link: "/feedback", color: "text-violet-500" },

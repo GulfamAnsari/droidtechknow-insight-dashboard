@@ -30,6 +30,7 @@ import StockNews from "./pages/StockNews";
 import StockAlerts from "./pages/StockAlerts";
 import VideoMeet from "./pages/VideoMeet";
 import PdfEditor from "./pages/PdfEditor";
+import TextEditor from "./pages/TextEditor";
 import GlobalFloatingPlayer from "./components/music/GlobalFloatingPlayer";
 
 const queryClient = new QueryClient({
@@ -93,6 +94,7 @@ const App = () => {
                     <Route path="stock-alerts" element={<StockAlerts />} />
                     <Route path="video-meet" element={<VideoMeet />} />
                     <Route path="pdf-editor" element={<PdfEditor />} />
+                    <Route path="text-editor" element={<TextEditor />} />
                   </Route>
                 </Route>
                 
