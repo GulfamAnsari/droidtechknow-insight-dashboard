@@ -173,3 +173,60 @@ body {
   scrollbar-width: thin;
   scrollbar-color: hsl(var(--scrollbar-music)) transparent;
 }
+
+.text-editor-content .tiptap {
+  min-height: 55vh;
+  outline: none;
+}
+
+.text-editor-content .tiptap p.is-editor-empty:first-child::before {
+  color: hsl(var(--muted-foreground));
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+.text-editor-content .tiptap table {
+  @apply w-full table-fixed border-collapse;
+}
+
+.text-editor-content .tiptap th,
+.text-editor-content .tiptap td {
+  @apply border border-border px-3 py-2 align-top;
+  min-width: 1em;
+}
+
+.text-editor-content .tiptap th {
+  @apply bg-muted font-semibold;
+}
+
+.text-editor-content .tiptap img {
+  @apply max-w-full;
+  height: auto;
+}
+
+.text-editor-content .tiptap ul[data-type="taskList"] {
+  list-style: none;
+  padding-left: 0;
+}
+
+.text-editor-content .tiptap li[data-type="taskItem"] {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.text-editor-content .tiptap li[data-type="taskItem"] > label {
+  flex: none;
+}
+
+.text-editor-content .tiptap li[data-type="taskItem"] > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.text-editor-content .tiptap li[data-type="taskItem"] input[type="checkbox"] {
+  accent-color: hsl(var(--primary));
+  margin-top: 0.3rem;
+}

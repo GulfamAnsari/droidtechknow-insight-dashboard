@@ -1,4 +1,4 @@
 # Project architecture rules
 
 - Add standalone tools as protected nested routes inside `DashboardLayout` and expose them as dashboard tiles, so app discovery and navigation stay consistent.
-- Keep the Text Editor client-only: use the existing TipTap package and browser local storage, matching the requested local persistence without introducing a backend dependency.
+- Keep Text Editor documents client-only in browser local storage and use the `@tiptap/react` editor, so the requested editing and persistence need no backend dependency.
