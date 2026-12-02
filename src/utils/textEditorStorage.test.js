@@ -4,17 +4,18 @@ import {
   loadTextEditorWorkspace,
   saveTextEditorWorkspace,
   TEXT_EDITOR_STORAGE_KEY,
-  type TextEditorStorage,
 } from "./textEditorStorage";
 
-class MemoryStorage implements TextEditorStorage {
-  private readonly values = new Map<string, string>();
+class MemoryStorage {
+  constructor() {
+    this.values = new Map();
+  }
 
-  getItem(key: string) {
+  getItem(key) {
     return this.values.get(key) ?? null;
   }
 
-  setItem(key: string, value: string) {
+  setItem(key, value) {
     this.values.set(key, value);
   }
 }
@@ -44,7 +45,7 @@ describe("text editor local storage", () => {
   });
 
   it("reports a failed save when browser storage is full or unavailable", () => {
-    const failingStorage: TextEditorStorage = {
+    const failingStorage = {
       getItem: () => null,
       setItem: () => {
         throw new Error("quota exceeded");
