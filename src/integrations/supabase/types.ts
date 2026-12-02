@@ -24,6 +24,7 @@ export type Database = {
           user_agent: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_id: string
@@ -60,6 +61,7 @@ export type Database = {
           user_id: string
           volume: number | null
         }
+        ComputedFields: never
         Insert: {
           command?: string | null
           command_seq?: number | null
